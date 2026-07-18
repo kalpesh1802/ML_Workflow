@@ -210,12 +210,10 @@ streamlit run app/app.py
 
 ## 👤 Author
 
-**Mahesh Bodhankar**
+**Kalpesh Patil**
 Aspiring Data Analyst / Data Scientist
 Skills: Python | SQL | Machine Learning | NLP | MLflow | Power BI
 
-🔗 GitHub: (https://github.com/MaheshAbodhankar)
-🔗 LinkedIn: https://www.linkedin.com/in/mahesh-bodhankar-7441942a4/
 
 ---
 
